@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titre Page</title>
+    <style>
+        label.center {
+            text-align: center;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Lien 1</a>
+            <a href="#">Lien 2</a>
+            <a href="#">Lien 3</a>
+        </nav>
+    </header>
+    
+    <main>
+        <section>
+            <article>
+                Lorem ipsum <br>
+                dolor sit amet consectetur<br>
+                adipisicing elit. Consequatur,<br>
+                possimus eveniet! <br>
+                Iure nisi sint hic ut<br>
+                fugit pariatur in omnis fugiat,<br>
+                libero adipisci perferendis nihil<br>
+                repellat beatae voluptas soluta debitis.
+            </article>
+        </section>
+        
+        <table border="1">
+            <caption>
+                <h2>Titre de mon tableau</h2>
+            </caption>
+            <thead>
+                <tr>
+                    <th>En-tête 1</th>
+                    <th>En-tête 2</th>
+                    <th>En-tête 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>item1</td>
+                    <td>item2</td>
+                    <td>item2</td>
+                </tr>
+                <tr>
+                    <td>Cellule 4</td>
+                    <td>Cellule 5</td>
+                    <td rowspan="2">Cellule 6</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Cellule 7</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th>Pied 1</th>
+                    <th>Pied 2</th>
+                    <th>Pied 3</th>
+                </tr>
+            </tfoot>
+        </table>
+        
+        <form action="test.html">
+            <select name="laliste" id="laliste" size="3">   
+                <option value="option1">Option 1</option>
+                <option value="option2" selected="selected">Option 2</option>
+                <optgroup label="Groupe 1">
+                    <option value="option3">Option 3</option>
+                    <option value="option4">Option 4</option>
+                    <option value="option3">Option 5</option>
+                </optgroup>
+            </select>
+
+            <label for="file">Fichier</label><input type="file" name="file" id="file">
+        </form>
+
+        <button onclick="document.location='default.asp'">HTML Tutorial</button>
+
+        
+        <form action="/action_page.php"
+            oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+            0
+            <input type="range"  id="a" name="a" value="50">
+            100 +
+            <input type="number" id="b" name="b" value="50">
+            =
+            <output name="x" for="a b"></output>
+            <br><br>
+            <input type="submit">
+        </form>
+
+        <form action="index.html" autocomplete="off" method="POST">
+            <fieldset>
+                <legend>Informations personnelles</legend>
+                <label for="fname" class="center">Prénom :</label>
+                <input type="text" id="fname" name="fname" required
+                oninput="setCustomValidity('')"
+                oninvalid="this.setCustomValidity('Merci d\'entrer votre nom, il est obligatoire.')"><br><br>
+                <label for="lname">Nom :</label>
+                <input type="text" id="lname" name="lname" required><br><br>
+                <button type="button" onclick="alert('Hello World !')">Click Me!</button>
+                <input type="submit" value="Soumettre">
+                <input type="reset" value="Reset">
+            </fieldset>
+        </form>
+
+    </main>
+    
+    <footer>
+        <p>ceci est mon footer</p>
+    </footer>
+</body>
+</html>
